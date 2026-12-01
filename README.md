@@ -2,7 +2,7 @@
 
 **3D Keyframe Animation, Mathematical Formula Engine & 1080p HD MP4 Rendering Studio.**
 
-* **[Download MultiEngineAnimationStudio.exe (Windows 64-bit)](https://github.com/patoriamz-dot/MultiEngine-3D-Animation-Studio/releases/latest/download/MultiEngineAnimationStudio.exe/releases/latest/download/MultiEngineAnimationStudio.exe)**
+* **[Download MultiEngineAnimationStudio.exe (Windows 64-bit)](https://github.com)**
 
 ![Live Demo](assets/studio_demo.gif)
 
