@@ -5,7 +5,7 @@
 ---
 
 ## Direct Download (Windows 64-bit)
-* **[Download MultiEngineAnimationStudio.exe (Latest Release)](https://://github.com)**
+* **[Download MultiEngineAnimationStudio.exe (Latest Release)](https://github.com/patoriamz-dot/MultiEngine-3D-Animation-Studio/releases/latest/download/MultiEngineAnimationStudio.exe)**
 * *Standalone executable — no Python installation required. Double-click to launch in your default browser.*
 
 ---
