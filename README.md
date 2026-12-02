@@ -1,3 +1,5 @@
+<img src="assets/studio_icon.png" width="110" height="110" alt="Multi-Engine 3D Studio Icon" />
+
 # Multi-Engine 3D Animation Studio (Windows)
 
 **3D Keyframe Animation, Mathematical Formula Engine & 1080p HD MP4 Rendering Studio.**
