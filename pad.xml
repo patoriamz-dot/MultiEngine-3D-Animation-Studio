@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>MultiEngine Cloud Syndicator</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) for automated software directory ingestion.</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>patoriamz-dot</Company_Name>
+    <Country>Kenya</Country>
+    <Company_WebSite_URL>https://itch.io</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Patrick</Author_First_Name>
+      <Author_Last_Name>Mburu</Author_Last_Name>
+      <Author_Email>muriatbetterdeals@gmail.com</Author_Email>
+      <Contact_First_Name>Patrick</Contact_First_Name>
+      <Contact_Last_Name>Mburu</Contact_Last_Name>
+      <Contact_Email>muriatbetterdeals@gmail.com</Contact_Email>
+    </Contact_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Multi-Engine 3D Animation Studio</Program_Name>
+    <Program_Version>1.0.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>02</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>29.00</Program_Cost_Dollars>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <Program_OS_Support>Win10,Win11,Windows 10,Windows 11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Category_Class>Graphic Apps::Animation</Program_Category_Class>
+    <File_Info>
+      <File_Size_Bytes>95420416</File_Size_Bytes>
+      <File_Size_K>93184</File_Size_K>
+      <File_Size_MB>91.0</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>Y</Has_Expire_Info>
+      <Expire_Count>7</Expire_Count>
+      <Expire_Based_On>Days</Expire_Based_On>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>3d-animation, mathematics, physics, visualization, mp4-export, simulation</Keywords>
+      <Char_Desc_45>3D keyframe &amp; math formula video studio</Char_Desc_45>
+      <Char_Desc_80>Turn 3D shapes and live math equations into 1080p Full HD MP4 videos in seconds </Char_Desc_80>
+      <Char_Desc_250>Turn 3D shapes and live math equations into 1080p Full HD MP4 videos in seconds without coding or Blender.</Char_Desc_250>
+      <Char_Desc_450>Multi-Engine 3D Animation Studio is a lightweight Windows desktop studio for creating 3D keyframe animations driven by live Matplotlib mathematical formulas and exporting directly to 1080p Full HD MP4 video. Features 10 3D shapes, 10 built-in wave presets, custom NumPy equation support, interactive camera orbit, and a 7-day free trial (key: compunadsolutions).</Char_Desc_450>
+      <Char_Desc_2000>Multi-Engine 3D Animation Studio is a lightweight Windows desktop studio for creating 3D keyframe animations driven by live Matplotlib mathematical formulas and exporting directly to 1080p Full HD MP4 video. Features 10 3D shapes, 10 built-in wave presets, custom NumPy equation support, interactive camera orbit, and a 7-day free trial (key: compunadsolutions).</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://itch.io</Application_Info_URL>
+      <Application_Order_URL>https://github.com</Application_Order_URL>
+      <Application_Screenshot_URL>https://githubusercontent.com</Application_Screenshot_URL>
+      <Application_Icon_URL>https://githubusercontent.com</Application_Icon_URL>
+      <Application_XML_File_URL>https://githubusercontent.com</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/releases/latest/download/MultiEngineAnimationStudio.exe</Primary_Download_URL>
+      <Secondary_Download_URL>https://itch.io</Secondary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>

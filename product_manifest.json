@@ -1,0 +1,25 @@
+{
+  "name": "Multi-Engine 3D Animation Studio",
+  "version": "1.0.0",
+  "release_date": "2026-12-02",
+  "author": "patoriamz-dot",
+  "support_email": "muriatbetterdeals@gmail.com",
+  "website": "https://itch.io",
+  "github_repo": "https://github.com",
+  "download_url": "https://github.com/releases/latest/download/MultiEngineAnimationStudio.exe",
+  "icon_url": "https://githubusercontent.com",
+  "screenshot_url": "https://githubusercontent.com",
+  "short_description": "Turn 3D shapes and live math equations into 1080p Full HD MP4 videos in seconds without coding or Blender.",
+  "full_description": "Multi-Engine 3D Animation Studio is a lightweight Windows desktop studio for creating 3D keyframe animations driven by live Matplotlib mathematical formulas and exporting directly to 1080p Full HD MP4 video. Features 10 3D shapes, 10 built-in wave presets, custom NumPy equation support, interactive camera orbit, and a 7-day free trial (key: compunadsolutions).",
+  "tags": [
+    "3d-animation",
+    "mathematics",
+    "physics",
+    "visualization",
+    "mp4-export",
+    "simulation"
+  ],
+  "price_usd": "29.00",
+  "price_kes": "3700",
+  "trial_key": "compunadsolutions"
+}
